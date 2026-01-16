@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sleep Sense AI - 개인정보처리방침 / Privacy Policy</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans KR', sans-serif;
+            line-height: 1.8;
+            color: #333;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            padding: 20px;
+        }
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 16px;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+            overflow: hidden;
+        }
+        .header {
+            background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+            color: white;
+            padding: 40px 30px;
+            text-align: center;
+        }
+        .header h1 {
+            font-size: 28px;
+            margin-bottom: 8px;
+        }
+        .header p {
+            opacity: 0.8;
+            font-size: 14px;
+        }
+        .lang-switch {
+            display: flex;
+            justify-content: center;
+            gap: 10px;
+            margin-top: 20px;
+        }
+        .lang-btn {
+            padding: 8px 20px;
+            border: 2px solid rgba(255,255,255,0.3);
+            background: transparent;
+            color: white;
+            border-radius: 20px;
+            cursor: pointer;
+            transition: all 0.3s;
+            font-size: 14px;
+        }
+        .lang-btn:hover, .lang-btn.active {
+            background: white;
+            color: #1a1a2e;
+        }
+        .content {
+            padding: 40px 30px;
+        }
+        .section {
+            margin-bottom: 30px;
+        }
+        .section h2 {
+            color: #667eea;
+            font-size: 18px;
+            margin-bottom: 12px;
+            padding-bottom: 8px;
+            border-bottom: 2px solid #eee;
+        }
+        .section p, .section li {
+            color: #555;
+            font-size: 15px;
+        }
+        .section ul {
+            padding-left: 20px;
+            margin-top: 10px;
+        }
+        .section li {
+            margin-bottom: 8px;
+        }
+        .highlight {
+            background: #f0f4ff;
+            padding: 15px 20px;
+            border-radius: 8px;
+            border-left: 4px solid #667eea;
+            margin: 15px 0;
+        }
+        .highlight strong {
+            color: #667eea;
+        }
+        .footer {
+            background: #f8f9fa;
+            padding: 20px 30px;
+            text-align: center;
+            font-size: 13px;
+            color: #888;
+        }
+        .hidden {
+            display: none;
+        }
+        @media (max-width: 600px) {
+            body {
+                padding: 10px;
+            }
+            .header {
+                padding: 30px 20px;
+            }
+            .header h1 {
+                font-size: 22px;
+            }
+            .content {
+                padding: 30px 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>Sleep Sense AI</h1>
+            <p>개인정보처리방침 / Privacy Policy</p>
+            <div class="lang-switch">
+                <button class="lang-btn active" onclick="showLang('ko')">한국어</button>
+                <button class="lang-btn" onclick="showLang('en')">English</button>
+            </div>
+        </div>
+
+        <!-- 한국어 버전 -->
+        <div id="content-ko" class="content">
+            <div class="section">
+                <h2>1. 개요</h2>
+                <p>Sleep Sense AI(이하 "앱")는 사용자의 개인정보를 소중히 여기며, 개인정보보호법 등 관련 법령을 준수합니다. 본 개인정보처리방침은 앱이 수집하는 정보와 그 이용 방법에 대해 안내합니다.</p>
+            </div>
+
+            <div class="section">
+                <h2>2. 수집하는 정보</h2>
+                <p>앱은 다음과 같은 정보를 수집합니다:</p>
+                <ul>
+                    <li><strong>오디오 데이터:</strong> 수면 중 코골이 분석을 위해 마이크를 통해 녹음된 음성 데이터</li>
+                    <li><strong>분석 결과:</strong> 코골이 횟수, 강도, 패턴 등 분석된 수면 데이터</li>
+                </ul>
+            </div>
+
+            <div class="section">
+                <h2>3. 정보의 저장 및 처리</h2>
+                <div class="highlight">
+                    <strong>중요:</strong> 모든 데이터는 사용자의 기기 내부에만 저장됩니다. 어떠한 데이터도 외부 서버로 전송되지 않습니다.
+                </div>
+                <ul>
+                    <li>녹음된 오디오 파일은 기기 내부 저장소에 저장됩니다</li>
+                    <li>분석 결과는 로컬 데이터베이스에 저장됩니다</li>
+                    <li>인터넷 연결 없이도 모든 기능을 사용할 수 있습니다</li>
+                </ul>
+            </div>
+
+            <div class="section">
+                <h2>4. 정보의 이용 목적</h2>
+                <p>수집된 정보는 다음 목적으로만 사용됩니다:</p>
+                <ul>
+                    <li>수면 중 코골이 감지 및 분석</li>
+                    <li>수면 품질 점수 산출</li>
+                    <li>수면 패턴 기록 및 통계 제공</li>
+                    <li>코골이 감지 시 진동 알림 제공</li>
+                </ul>
+            </div>
+
+            <div class="section">
+                <h2>5. 제3자 제공</h2>
+                <p>앱은 사용자의 개인정보를 제3자에게 제공하지 않습니다. 모든 데이터 처리는 사용자의 기기 내에서만 이루어집니다.</p>
+            </div>
+
+            <div class="section">
+                <h2>6. 데이터 삭제</h2>
+                <p>사용자는 언제든지 앱 내 데이터를 삭제할 수 있습니다:</p>
+                <ul>
+                    <li>앱 삭제 시 모든 데이터가 자동으로 삭제됩니다</li>
+                    <li>기기 설정에서 앱 데이터를 개별적으로 삭제할 수 있습니다</li>
+                </ul>
+            </div>
+
+            <div class="section">
+                <h2>7. 권한 사용</h2>
+                <p>앱은 다음 권한을 사용합니다:</p>
+                <ul>
+                    <li><strong>마이크 (RECORD_AUDIO):</strong> 수면 중 소리를 녹음하여 코골이를 분석하기 위해 필요합니다</li>
+                    <li><strong>알림 (POST_NOTIFICATIONS):</strong> 수면 모니터링 상태를 표시하기 위해 필요합니다</li>
+                    <li><strong>진동 (VIBRATE):</strong> 코골이 감지 시 진동 알림을 제공하기 위해 필요합니다</li>
+                </ul>
+            </div>
+
+            <div class="section">
+                <h2>8. 문의</h2>
+                <p>개인정보처리방침에 관한 문의사항이 있으시면 아래로 연락해 주세요:</p>
+                <p>이메일: qngeppetto@gmail.com</p>
+            </div>
+
+            <div class="section">
+                <h2>9. 방침 변경</h2>
+                <p>본 개인정보처리방침은 법령 변경이나 서비스 변경 시 수정될 수 있습니다. 변경 시 앱 내 공지를 통해 안내드립니다.</p>
+                <p style="margin-top: 15px; color: #888;">최종 수정일: 2026년 1월 16일</p>
+            </div>
+        </div>
+
+        <!-- English Version -->
+        <div id="content-en" class="content hidden">
+            <div class="section">
+                <h2>1. Overview</h2>
+                <p>Sleep Sense AI ("the App") values your privacy and complies with applicable privacy laws. This Privacy Policy explains what information we collect and how we use it.</p>
+            </div>
+
+            <div class="section">
+                <h2>2. Information We Collect</h2>
+                <p>The App collects the following information:</p>
+                <ul>
+                    <li><strong>Audio Data:</strong> Sound recordings captured through the microphone for snoring analysis during sleep</li>
+                    <li><strong>Analysis Results:</strong> Analyzed sleep data including snore count, intensity, and patterns</li>
+                </ul>
+            </div>
+
+            <div class="section">
+                <h2>3. Data Storage and Processing</h2>
+                <div class="highlight">
+                    <strong>Important:</strong> All data is stored only on your device. No data is transmitted to external servers.
+                </div>
+                <ul>
+                    <li>Recorded audio files are stored in your device's internal storage</li>
+                    <li>Analysis results are stored in a local database</li>
+                    <li>All features work without an internet connection</li>
+                </ul>
+            </div>
+
+            <div class="section">
+                <h2>4. Purpose of Data Use</h2>
+                <p>Collected information is used only for the following purposes:</p>
+                <ul>
+                    <li>Detecting and analyzing snoring during sleep</li>
+                    <li>Calculating sleep quality scores</li>
+                    <li>Recording sleep patterns and providing statistics</li>
+                    <li>Providing vibration alerts when snoring is detected</li>
+                </ul>
+            </div>
+
+            <div class="section">
+                <h2>5. Third-Party Sharing</h2>
+                <p>The App does not share your personal information with third parties. All data processing occurs only on your device.</p>
+            </div>
+
+            <div class="section">
+                <h2>6. Data Deletion</h2>
+                <p>You can delete your data at any time:</p>
+                <ul>
+                    <li>All data is automatically deleted when you uninstall the App</li>
+                    <li>You can manually clear app data through your device settings</li>
+                </ul>
+            </div>
+
+            <div class="section">
+                <h2>7. Permissions Used</h2>
+                <p>The App uses the following permissions:</p>
+                <ul>
+                    <li><strong>Microphone (RECORD_AUDIO):</strong> Required to record sounds during sleep for snoring analysis</li>
+                    <li><strong>Notifications (POST_NOTIFICATIONS):</strong> Required to display sleep monitoring status</li>
+                    <li><strong>Vibration (VIBRATE):</strong> Required to provide vibration alerts when snoring is detected</li>
+                </ul>
+            </div>
+
+            <div class="section">
+                <h2>8. Contact</h2>
+                <p>If you have any questions about this Privacy Policy, please contact us:</p>
+                <p>Email: qngeppetto@gmail.com</p>
+            </div>
+
+            <div class="section">
+                <h2>9. Policy Changes</h2>
+                <p>This Privacy Policy may be updated due to changes in laws or services. We will notify you of any changes through the App.</p>
+                <p style="margin-top: 15px; color: #888;">Last Updated: January 16, 2026</p>
+            </div>
+        </div>
+
+        <div class="footer">
+            <p>&copy; 2026 Sleep Sense AI. All rights reserved.</p>
+        </div>
+    </div>
+
+    <script>
+        function showLang(lang) {
+            document.getElementById('content-ko').classList.toggle('hidden', lang !== 'ko');
+            document.getElementById('content-en').classList.toggle('hidden', lang !== 'en');
+
+            document.querySelectorAll('.lang-btn').forEach(btn => {
+                btn.classList.remove('active');
+            });
+            event.target.classList.add('active');
+        }
+    </script>
+</body>
+</html>
